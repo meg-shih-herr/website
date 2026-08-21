@@ -3,7 +3,7 @@
         "title": "Therapy to Reconnect, Heal, and Flourish",
         "subtitle": "I work with individuals struggling with shame, vulnerability, and difficulty connecting with themselves and others.", 
         "buttons": {
-            "primary": "Start Your Journey",
+            "primary": "Book a Free Consultation",
             "secondary": "Learn About My Approach"
         }
     },
@@ -19,7 +19,7 @@
         "services": [
             {
                 "title": "Individual Therapy",
-                "description": "I offer one-on-one therapy to adult clients. Concerns I work with include anxiety, complex trauma, depression, emotional dysregulation, grief/loss, identity development, perfectionism, relationships, shame/vulnerability, trauma, university students, and more.",
+                "description": "I offer one-on-one therapy to adult clients. Concerns I work with include anxiety, complex trauma, depression, emotional dysregulation, grief/loss, identity development, perfectionism, relationships, shame/vulnerability, spirituality, trauma, university students, and more.",
                 "icon": "individual-therapy-icon.svg"
             },
             {
@@ -38,6 +38,40 @@
                 "icon": "individual-therapy-icon.svg"
             }
         ]
+    },
+    "workshops": {
+        "title": "Workshops and Groups",
+        "content": [
+            "I offer various workshops and group therapy sessions to provide additional support and healing opportunities. These group settings can be particularly powerful for individuals who benefit from shared experiences and peer support.",
+            "Coming soon!"
+        ],
+        "workshops": [
+            {
+                "title": "Trauma Recovery Group",
+                "description": "A supportive group for individuals who have experienced trauma and are working toward healing and recovery. This group focuses on building coping skills, processing experiences, and creating connections with others on similar journeys.",
+                "schedule": "Bi-weekly on Thursdays, 6:00-7:30 PM",
+                "format": "In-person and virtual options available"
+            },
+            {
+                "title": "Mindfulness and Self-Compassion Workshop",
+                "description": "A 6-week workshop series designed to help participants develop mindfulness practices and cultivate self-compassion. Perfect for those struggling with self-criticism and perfectionism.",
+                "schedule": "Weekly on Saturdays, 10:00-11:30 AM",
+                "format": "In-person"
+            },
+            {
+                "title": "Asian-American Identity and Mental Health",
+                "description": "A specialized group for Asian-American individuals exploring the intersection of cultural identity, family dynamics, and mental health. This group addresses unique challenges faced by the Asian-American community.",
+                "schedule": "Monthly on first Sunday, 2:00-3:30 PM",
+                "format": "Virtual"
+            },
+            {
+                "title": "New Parent Support Group",
+                "description": "A supportive space for new parents navigating the challenges and joys of parenthood. This group addresses postpartum mental health, parenting anxiety, and building a support network.",
+                "schedule": "Bi-weekly on Wednesdays, 7:00-8:30 PM",
+                "format": "Virtual"
+            }
+        ],
+        "note": "All workshops require pre-registration. Please contact me to learn more about current availability and to discuss which group might be the best fit for you."
     },
     "education": {
         "title": "My Education",
@@ -65,10 +99,17 @@
                 "*Longer sessions may be requested, though fees will be adjusted accordingly. Please discuss with me beforehand if you are interested in a longer session."
             ]
         },
+        "hours": {
+            "title": "Hours",
+            "content": [
+                "Therapy sessions are offered 8am–2pm."
+            ]
+        },
         "insurance": {
             "title": "Insurance",
             "content": [
-                "At this time, I do not accept insurance, but I can provide you with a superbill for you to seek reimbursement from your insurance company. I would recommend you contact your insurance provider prior to starting therapy to inquire about out-of-network benefits."
+                "I currently accept UnitedHealthcare (UHC) and Kaiser Permanente insurance plans.",
+                "If you have UHC or Kaiser insurance, I can verify your benefits before we begin so you have a clear understanding of your expected out-of-pocket cost."
             ]
         },
         "cancellationPolicy": {
@@ -97,8 +138,9 @@
             {
                 "title": "Free Consultation",
                 "description": "15-minute phone call to discuss your needs and see if we are a good fit.",
-                "buttonText": "Schedule Now",
-                "buttonLink": "contact.html"
+                "buttonText": "Book a Free Consultation",
+                "buttonLink": "contact.html",
+                "buttonClass": "btn-cta"
             },
             {
                 "title": "Questions?",

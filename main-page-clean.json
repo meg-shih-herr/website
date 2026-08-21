@@ -3,7 +3,7 @@
         "title": "Therapy to Reconnect, Heal, and Flourish",
         "subtitle": "I work with individuals struggling with shame, vulnerability, and difficulty connecting with themselves and others.", 
         "buttons": {
-            "primary": "Start Your Journey",
+            "primary": "Book a Free Consultation",
             "secondary": "Learn About My Approach"
         }
     },
@@ -65,10 +65,17 @@
                 "*Longer sessions may be requested, though fees will be adjusted accordingly. Please discuss with me beforehand if you are interested in a longer session."
             ]
         },
+        "hours": {
+            "title": "Hours",
+            "content": [
+                "Therapy sessions are offered 8am–2pm."
+            ]
+        },
         "insurance": {
             "title": "Insurance",
             "content": [
-                "At this time, I do not accept insurance, but I can provide you with a superbill for you to seek reimbursement from your insurance company. I would recommend you contact your insurance provider prior to starting therapy to inquire about out-of-network benefits."
+                "I currently accept UnitedHealthcare (UHC) and Kaiser Permanente insurance plans.",
+                "If you have UHC or Kaiser insurance, I can verify your benefits before we begin so you have a clear understanding of your expected out-of-pocket cost."
             ]
         },
         "cancellationPolicy": {
@@ -97,8 +104,9 @@
             {
                 "title": "Free Consultation",
                 "description": "15-minute phone call to discuss your needs and see if we're a good fit.",
-                "buttonText": "Schedule Now",
-                "buttonLink": "contact.html"
+                "buttonText": "Book a Free Consultation",
+                "buttonLink": "contact.html",
+                "buttonClass": "btn-cta"
             },
             {
                 "title": "Questions?",

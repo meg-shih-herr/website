@@ -103,6 +103,44 @@ p {
     box-shadow: 0 8px 25px rgba(181, 160, 152, 0.3);
 }
 
+.btn-cta {
+    display: inline-block;
+    padding: 18px 36px;
+    border-radius: var(--border-radius);
+    text-decoration: none;
+    font-family: var(--font-primary);
+    font-weight: 700;
+    font-size: 1.15rem;
+    letter-spacing: 0.02em;
+    line-height: 1.2;
+    text-align: center;
+    color: var(--white);
+    background-color: var(--sage-green);
+    border: 2px solid var(--sage-green);
+    box-shadow: 0 6px 20px rgba(107, 124, 111, 0.35);
+    transition: var(--transition);
+    cursor: pointer;
+}
+
+.btn-cta:hover {
+    background-color: var(--deep-brown);
+    border-color: var(--deep-brown);
+    color: var(--white);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 28px rgba(139, 111, 99, 0.4);
+}
+
+.hero-buttons .btn-cta {
+    font-size: 1.25rem;
+    padding: 20px 40px;
+}
+
+.nav-cta .btn-cta {
+    font-size: 0.95rem;
+    padding: 12px 18px;
+    white-space: nowrap;
+}
+
 .btn-secondary {
     background-color: transparent;
     color: var(--deep-brown);
@@ -348,7 +386,7 @@ p {
 /* Education Section */
 .education-section {
     padding: var(--section-padding);
-    background-color: var(--light-neutral);
+    background-color: var(--white);
 }
 
 .education-section h2 {
@@ -389,7 +427,7 @@ p {
 /* Experience Section */
 .experience-section {
     padding: var(--section-padding);
-    background-color: var(--white);
+    background-color: var(--light-neutral);
 }
 
 .experience-section h2 {
@@ -427,7 +465,7 @@ p {
 /* Policies Section */
 .policies-section {
     padding: var(--section-padding);
-    background-color: var(--light-neutral);
+    background-color: var(--white);
 }
 
 .policies-section h2,
@@ -520,7 +558,19 @@ p {
     color: var(--white);
     opacity: 0.95;
     max-width: 800px;
-    margin: 0 auto;
+    margin: 0 auto 28px;
+}
+
+.contact-hero .btn-cta {
+    background-color: var(--white);
+    color: var(--sage-green);
+    border-color: var(--white);
+}
+
+.contact-hero .btn-cta:hover {
+    background-color: var(--deep-brown);
+    color: var(--white);
+    border-color: var(--deep-brown);
 }
 
 /* Contact Info Section */
@@ -742,6 +792,25 @@ p {
 .services-preview {
     padding: var(--section-padding);
     background-color: var(--white);
+}
+
+/* Workshops Section */
+.workshops-section {
+    padding: var(--section-padding);
+    background-color: var(--light-neutral);
+}
+
+.workshops-section h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    color: var(--deep-brown);
+    font-size: clamp(1.8rem, 3vw, 2.2rem);
+}
+
+.workshops-section p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    text-align: left;
 }
 
 .section-title {
@@ -988,6 +1057,21 @@ p {
     }
 }
 
+@media (max-width: 1200px) {
+    .nav-list {
+        gap: 18px;
+    }
+
+    .nav-cta {
+        margin-left: 16px;
+    }
+
+    .nav-cta .btn-cta {
+        font-size: 0.85rem;
+        padding: 10px 14px;
+    }
+}
+
 /* Responsive Design */
 @media (max-width: 768px) {
     .nav-list {
@@ -1067,6 +1151,14 @@ p {
         max-width: 90vw;
     }
 
+    .nav-menu.active .nav-cta .btn-cta {
+        display: block;
+        width: 100%;
+        font-size: 1.1rem;
+        padding: 16px 24px;
+        white-space: normal;
+    }
+
     :root {
         --section-padding: 60px 0;
     }
@@ -1118,13 +1210,15 @@ p {
 .contact-card,
 .nav-link,
 .btn-primary,
-.btn-secondary {
+.btn-secondary,
+.btn-cta {
     transition: var(--transition);
 }
 
 /* Focus states for accessibility */
 .btn-primary:focus,
 .btn-secondary:focus,
+.btn-cta:focus,
 .nav-link:focus {
     outline: 2px solid var(--primary-accent);
     outline-offset: 2px;
@@ -1376,3 +1470,6 @@ html {
         padding: 0 20px;
     }
 }
+
+/* Force Workshops Section Background - High Priority */
+/* removed forced workshops overrides to allow alternation */

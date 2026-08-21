@@ -99,7 +99,7 @@ class ContentLoader {
         }
 
         if (heroButtons) {
-            const primaryBtn = heroButtons.querySelector('.btn-primary');
+            const primaryBtn = heroButtons.querySelector('.btn-cta, .btn-primary');
             const secondaryBtn = heroButtons.querySelector('.btn-secondary');
             if (primaryBtn) primaryBtn.textContent = content.hero.buttons.primary;
             if (secondaryBtn) secondaryBtn.textContent = content.hero.buttons.secondary;
@@ -152,6 +152,25 @@ class ContentLoader {
             }
         } else {
             console.warn('Services section not found');
+        }
+
+        // Workshops section
+        const workshopsSection = document.querySelector('#workshops .content-wrapper');
+        if (workshopsSection) {
+            const title = workshopsSection.querySelector('h2');
+            const contentDiv = workshopsSection.querySelector('p');
+
+            if (title) {
+                title.textContent = content.workshops.title;
+                console.log('Updated workshops title');
+            }
+            if (contentDiv && content.workshops) {
+                // Join the content array with a space to create a single paragraph
+                contentDiv.innerHTML = content.workshops.content.join(' ');
+                console.log('Updated workshops content');
+            }
+        } else {
+            console.warn('Workshops section not found');
         }
 
         // Education section
@@ -229,6 +248,13 @@ class ContentLoader {
                         </div>
                     </div>
                     
+                    <div id="hours" class="policy-item">
+                        <h3>${content.policies.hours.title}</h3>
+                        <div class="policy-content">
+                            ${content.policies.hours.content.map(item => `<p>${item}</p>`).join('')}
+                        </div>
+                    </div>
+                    
                     <div id="insurance" class="policy-item">
                         <h3>${content.policies.insurance.title}</h3>
                         <div class="policy-content">
@@ -301,7 +327,7 @@ class ContentLoader {
                     <div class="contact-card">
                         <h3>${card.title}</h3>
                         <p>${card.description}</p>
-                        <a href="${card.buttonLink}" class="btn-primary">${card.buttonText}</a>
+                        <a href="${card.buttonLink}" class="${card.buttonClass || 'btn-primary'}">${card.buttonText}</a>
                     </div>
                 `).join('');
                 console.log('Updated contact preview cards');

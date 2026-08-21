@@ -14,7 +14,12 @@
             {
                 "title": "📍 Location",
                 "content": "Golden, CO",
-                "note": "Telehealth only for now"
+                "note": "Located in Golden, CO"
+            },
+            {
+                "title": "🕐 Session Hours",
+                "content": "8am–2pm",
+                "note": "Therapy sessions are offered between 8am and 2pm."
             },
             {
                 "title": "🕐 Response Time",
@@ -128,7 +133,11 @@
             },
             {
                 "question": "Where are you located?",
-                "answer": "Currently, I am only offering telehealth sessions via a HIPAA-compliant platform."
+                "answer": "I offer in-person sessions in my downtown Golden office as well as telehealth sessions via a HIPAA-compliant platform."
+            },
+            {
+                "question": "What are your session hours?",
+                "answer": "Therapy sessions are offered 8am–2pm."
             }
         ]
     },

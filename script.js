@@ -24,7 +24,7 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 
     // Also close mobile menu when clicking any Schedule Consultation button in nav-cta
-    document.querySelectorAll('.nav-cta .btn-primary').forEach(scheduleBtn => {
+    document.querySelectorAll('.nav-cta a').forEach(scheduleBtn => {
         scheduleBtn.addEventListener('click', () => {
             hamburger.classList.remove('active');
             navMenu.classList.remove('active');
@@ -166,7 +166,7 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 
     // Button click animations
-    const buttons = document.querySelectorAll('.btn-primary, .btn-secondary');
+    const buttons = document.querySelectorAll('.btn-primary, .btn-secondary, .btn-cta');
     buttons.forEach(button => {
         button.addEventListener('click', function(e) {
             const ripple = document.createElement('span');
